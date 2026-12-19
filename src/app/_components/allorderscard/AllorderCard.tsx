@@ -53,7 +53,7 @@ const AllorderCard = ({ order }: { order: Order }) => {
       }`}
     >
       {/* Top row */}
-      <div className="flex items-start gap-6 p-6">
+      <div className="flex flex-wrap sm:flex-nowrap items-start gap-4 sm:gap-6 p-4 sm:p-6">
 
         {/* Image */}
         <div className="relative shrink-0">
@@ -67,7 +67,7 @@ const AllorderCard = ({ order }: { order: Order }) => {
         </div>
 
         {/* Info */}
-        <div className="flex-1 flex flex-col gap-2">
+        <div className="flex-1 min-w-0 flex flex-col gap-2">
           <span
             className={`self-start flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-lg ${
               order.isDelivered

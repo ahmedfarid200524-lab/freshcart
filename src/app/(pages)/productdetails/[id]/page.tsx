@@ -41,7 +41,7 @@ const data :Product = await getSingleProducts(id)
 
             <div className='flex flex-col gap-4'>
 
-              <h2 className='font-bold text-4xl'>{data?.slug}</h2>
+              <h2 className='font-bold text-2xl sm:text-4xl break-words'>{data?.slug}</h2>
 
               <div className='flex gap-3 items-center'>
 
@@ -62,7 +62,7 @@ const data :Product = await getSingleProducts(id)
             </div>
 
             <div>
-              <h1 className='font-bold text-4xl'>{data?.price} EGP</h1>
+              <h1 className='font-bold text-2xl sm:text-4xl'>{data?.price} EGP</h1>
             </div>
 
             <div>

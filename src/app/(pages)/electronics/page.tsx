@@ -49,7 +49,7 @@ export default async function ElectronicsPage() {
               <i className="fa-solid fa-box-open text-white text-2xl"></i>
             </div>
             <div>
-              <h2 className="text-4xl text-white font-bold">{category.name}</h2>
+              <h2 className="text-2xl sm:text-4xl text-white font-bold">{category.name}</h2>
               <p className="text-gray-100">Browse products in {category.name}</p>
             </div>
           </div>
@@ -58,7 +58,7 @@ export default async function ElectronicsPage() {
       
       <div className="md:p-30 p-8 pt-4 pb-4 md:pt-6 md:pb-6">
 
-      <div className="grid md:grid-cols-5 gap-5 md:w-[100%] grid-cols-1">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5 md:w-[100%]">
         {products?.map((product: Product) => (
           <Prodcard product={product} key={product._id} />
         ))}

@@ -26,7 +26,7 @@ const Home = async () => {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-5 gap-5 md:w-[100%] grid-cols-1">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5 md:w-[100%]">
           {data?.map((product: Product) => (
             <Prodcard product={product} key={product._id} />
           ))}

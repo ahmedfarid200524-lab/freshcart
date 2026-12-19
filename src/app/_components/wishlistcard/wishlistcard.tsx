@@ -28,7 +28,7 @@ const Wishlistcard = () => {
     {wish?.map((item: any) => (
   <div
     key={item.id}
-    className='grid grid-cols-[2fr_1fr_1fr_1.3fr] items-center px-6 py-5'
+    className='grid grid-cols-[2fr_1fr_1fr_1.3fr] min-w-[640px] items-center px-6 py-5'
   >
     <div className='flex items-center gap-4'>
       <div className='size-[72px] rounded-xl border border-gray-100 bg-gray-50 flex items-center justify-center overflow-hidden'>

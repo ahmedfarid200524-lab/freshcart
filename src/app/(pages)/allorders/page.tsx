@@ -22,7 +22,7 @@ const Allorders = async () => {
         </div>
 
         {/* Title */}
-        <div className="flex items-start justify-between mt-6">
+        <div className="flex flex-wrap items-start justify-between gap-3 mt-6">
           <div className="flex items-center gap-4">
             <div className="bg-gradient-to-br from-green-500 to-green-600 rounded-2xl size-14 flex items-center justify-center shadow-lg shadow-green-600/25">
               <i className="fa-solid fa-box text-white text-xl"></i>

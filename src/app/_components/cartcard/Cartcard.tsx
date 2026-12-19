@@ -51,7 +51,7 @@ const Cartcard = () => {
         <span className="text-xs text-gray-400">per unit</span>
       </p>
 
-      <div className="flex items-end justify-between gap-4 mt-4">
+      <div className="flex flex-wrap items-end justify-between gap-4 mt-4">
         {/* Quantity */}
         <div className="inline-flex items-center gap-1 rounded-xl border border-gray-200 bg-white p-1">
           <button  onClick={() => {Updatecart(item.product.id, item.count - 1)}} className=" cursor-pointer size-8 rounded-lg text-gray-400 flex items-center justify-center hover:bg-gray-100">

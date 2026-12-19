@@ -143,7 +143,7 @@ const Cart = () => {
           </div>
         </div>
       </div>) : <div className='min-h-lvh flex justify-center items-center mb-10 '>
-         <div className='flex flex-col justify-center items-center gap-4 w-1/2 m-auto '>
+         <div className='flex flex-col justify-center items-center gap-4 w-full px-4 sm:w-1/2 m-auto '>
                  <div className='bg-gray-100 rounded-2xl p-5'>
           
                    <i className="fa-solid fa-box-open text-gray-300 text-4xl"></i>

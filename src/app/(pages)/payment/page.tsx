@@ -98,7 +98,7 @@ async function onlinePayment(){
         </div>
 
         {/* Title */}
-        <div className="flex items-start justify-between mt-4">
+        <div className="flex flex-wrap items-start justify-between gap-3 mt-4">
           <div>
             <div className="flex items-center gap-3">
               <div className="bg-green-600 rounded-xl size-10 flex items-center justify-center shadow-md">

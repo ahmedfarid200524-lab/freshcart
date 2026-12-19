@@ -17,7 +17,7 @@ const Beauty_Health = () => {
                   <i className="fa-solid fa-box-open text-white text-2xl"></i>
               </div>
               <div>
-                <h2 className='text-4xl text-white font-bold'>All Products</h2>
+                <h2 className='text-2xl sm:text-4xl text-white font-bold'>All Products</h2>
                 <p className='text-gray-100'>Explore our complete product collection</p>
               </div>
             </div>

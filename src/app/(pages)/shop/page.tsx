@@ -21,7 +21,7 @@ const Shop = async () => {
                   <i className="fa-solid fa-box-open text-white text-2xl"></i>
               </div>
               <div>
-                <h2 className='text-4xl text-white font-bold'>All Products</h2>
+                <h2 className='text-2xl sm:text-4xl text-white font-bold'>All Products</h2>
                 <p className='text-gray-100'>Explore our complete product collection</p>
               </div>
             </div>
@@ -37,7 +37,7 @@ const Shop = async () => {
 
 
     <p className='mb-3 text-gray-500'>Showing 40 products</p>
-     <div className="grid md:grid-cols-5 gap-5 md:w-[100%] grid-cols-1">
+     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5 md:w-[100%]">
       
   {data?.map((product:Product , idx:number) => (
     <Prodcard product={product} key={idx}/>

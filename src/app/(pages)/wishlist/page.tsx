@@ -41,10 +41,10 @@ const Wishlist =  () => {
 
         {/* Table */}
         <div className='px-6 md:px-10 py-8'>
-          <div className='bg-white rounded-2xl border border-gray-200 overflow-hidden'>
+          <div className='bg-white rounded-2xl border border-gray-200 overflow-x-auto'>
 
             {/* Table head */}
-            <div className='grid grid-cols-[2fr_1fr_1fr_1.3fr] items-center bg-gray-50 border-b border-gray-200 px-6 py-4 text-sm text-gray-500'>
+            <div className='grid grid-cols-[2fr_1fr_1fr_1.3fr] min-w-[640px] items-center bg-gray-50 border-b border-gray-200 px-6 py-4 text-sm text-gray-500'>
               <p>Product</p>
               <p className='text-center'>Price</p>
               <p className='text-center'>Status</p>
@@ -64,7 +64,7 @@ const Wishlist =  () => {
 
       </div>) : (
         <div className='min-h-lvh flex justify-center items-center '>
-               <div className='flex flex-col justify-center items-center gap-4 w-1/2 m-auto '>
+               <div className='flex flex-col justify-center items-center gap-4 w-full px-4 sm:w-1/2 m-auto '>
                    <div className='bg-gray-100 rounded-2xl p-5'>
                        <i className="fa-regular fa-heart text-gray-300 text-4xl"></i>
 
